@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Jupyter / IDE
+.ipynb_checkpoints/
+.vscode/
+.idea/
+
+# Dataset (do not commit downloaded data by default)
+data/*
+!data/README.md
+!data/.gitkeep
+
+# Generated outputs
+outputs/*
+!outputs/figures/
+!outputs/metrics/
+!outputs/models/
+outputs/figures/*
+outputs/metrics/*
+outputs/models/*
+!outputs/figures/.gitkeep
+!outputs/metrics/.gitkeep
+!outputs/models/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
